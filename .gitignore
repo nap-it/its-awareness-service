@@ -1,0 +1,32 @@
+cmake-build*/
+.DS_Store
+.idea/
+.vscode/
+Ideas/
+build/
+**/paho-mqtt-cpp-wrapper
+**/rapidjson
+**/spdlog
+
+
+# FROM https://www.toptal.com/developers/gitignore/api/cmake
+### CMake ###
+CMakeLists.txt.user
+CMakeCache.txt
+CMakeFiles
+CMakeScripts
+Testing
+Makefile
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+CTestTestfile.cmake
+_deps
+
+### CMake Patch ###
+*-prefix/
+
+AdapterTest/
+adapters/tests/
+**_copy.cpp
+

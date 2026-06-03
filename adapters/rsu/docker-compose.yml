@@ -1,0 +1,11 @@
+version: '2.4'
+services:
+  rsuadapter:
+    container_name: rsuadapter
+    image: rsu-adapter:latest
+    environment:
+      - CORRUPTION_PROTECTION=true
+    volumes:
+      - ./config.ini:/config.ini
+      - ./info.ini:/info.ini
+    network_mode: host

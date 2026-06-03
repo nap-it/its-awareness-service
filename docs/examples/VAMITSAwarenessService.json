@@ -1,0 +1,35 @@
+{
+    "vamParameters": {
+        "basicContainer": {
+            "stationType": 2,
+            "referencePosition": {
+                "latitude": 40.07128143310547,
+                "longitude": -8.404999732971191,
+                "positionConfidenceEllipse": {
+                    "semiMajorConfidence": 4095,
+                    "semiMinorConfidence": 4095,
+                    "semiMajorOrientation": 3601
+                },
+                "altitude": {
+                    "altitudeValue": 800001,
+                    "altitudeConfidence": 15
+                }
+            }
+        },
+        "vruHighFrequencyContainer": {
+            "heading": {
+                "headingValue": 90.0,
+                "headingConfidence": 127.0
+            },
+            "speed": {
+                "speedValue": 12.5,
+                "speedConfidence": 127.0
+            },
+            "longitudinalAcceleration": {
+                "longitudinalAccelerationValue": 0.4000,
+                "longitudinalAccelerationConfidence": 102.0
+            }
+        }
+    },
+    "generationDeltaTime": 46453
+}

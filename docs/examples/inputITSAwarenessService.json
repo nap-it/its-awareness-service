@@ -1,0 +1,11 @@
+{
+  "latitude": 40.07128,
+  "longitude": -8.405,
+  "speedValue": 12.5,
+  "headingValue": 90.0,
+  "yawRateValue": 1.1459155902616465,
+  "longitudinalAcceleration": {
+    "value": 0.4,
+    "confidence": 1023
+  }
+}

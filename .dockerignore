@@ -1,0 +1,9 @@
+.vscode/
+build/
+docs/
+examples/
+Ideas/
+images/
+tests/
+README.md
+.gitignore

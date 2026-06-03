@@ -1,0 +1,47 @@
+services:
+  awareness-service:
+    container_name: awareness-service
+    image: ghcr.io/nap-it/its-awareness-service:awareness-service
+    environment:
+      - CORRUPTION_PROTECTION=true
+    volumes:
+      - ./awarenessService/config.ini:/config.ini
+      - ./logs:/logs
+    network_mode: host
+
+  rsu-adapter:
+    container_name: rsu-adapter
+    image: ghcr.io/nap-it/its-awareness-service:rsu-adapter
+    environment:
+      - CORRUPTION_PROTECTION=true
+    volumes:
+      - ./adapters/rsu/config.ini:/config.ini
+      - ./adapters/rsu/info.ini:/info.ini
+    network_mode: host
+
+  # gps-adapter:
+  #   container_name: gps-adapter
+  #   image: ghcr.io/nap-it/its-awareness-service:gps-adapter
+  #   environment:
+  #     - CORRUPTION_PROTECTION=true
+  #   volumes:
+  #     - ./adapters/gps/config.ini:/config.ini
+  #   network_mode: host
+
+  # fixed-path-adapter:
+  #   container_name: fixed-path-adapter
+  #   image: ghcr.io/nap-it/its-awareness-service:fixed-path-adapter
+  #   environment:
+  #     - CORRUPTION_PROTECTION=true
+  #   volumes:
+  #     - ./adapters/fixed-path/config.ini:/config.ini
+  #   network_mode: host
+
+  # autoware-adapter:
+  #   container_name: autoware-adapter
+  #   image: ghcr.io/nap-it/its-awareness-service:autoware-adapter
+  #   environment:
+  #     - CORRUPTION_PROTECTION=true
+  #   volumes:
+  #     - ./adapters/autoware/config.ini:/config.ini
+  #   network_mode: host
